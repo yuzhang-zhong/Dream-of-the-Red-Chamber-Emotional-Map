@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it using the metadata below."
+type: software
+title: "Dream of the Red Chamber Emotional Landscape (红楼梦情绪地景图): 120-Chapter Spatial and Relationship Atlas"
+authors:
+  - family-names: "Zhong"
+    given-names: "Yuzhang"
+repository-code: "https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map"
+url: "https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map"
+license: "MIT"
+abstract: "Interactive Next.js 16 + React 19 + D3 digital-humanities web application mapping emotional intensity, Grand View Garden (Daguanyuan) locations, character movements, seasonal shifts, and relationship ties across all 120 chapters of Cao Xueqin's Dream of the Red Chamber (Hongloumeng / Story of the Stone)."
+keywords:
+  - "dream-of-the-red-chamber"
+  - "hongloumeng"
+  - "story-of-the-stone"
+  - "daguanyuan"
+  - "digital-humanities"
+  - "chinese-literature"
+  - "emotion-map"
+  - "character-network"
+  - "d3js"
+  - "nextjs"
