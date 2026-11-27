@@ -21,3 +21,6 @@ cd Dream-of-the-Red-Chamber-Emotional-Map && npm ci && npm run dev
 ## Key Files
 - [README (简体中文)](README.md) · [README (English)](README.en.md)
 - [Atlas Data](src/data/atlas.ts) · [120 Chapter Titles](src/data/chapter-titles.ts) · [Content Validator](scripts/validate-content.ts)
+
+## Multi-Angle Search & Slang Mapping
+- **Pain-Point / Alternative-To**: Dynamic 120-chapter spatial & emotional alternative to static Hongloumeng character-network diagrams (`红学数字人文可视化`、`潇湘馆怡红院蘅芜苑大观园地图`、`宝黛钗人物轨迹与共现统计`).

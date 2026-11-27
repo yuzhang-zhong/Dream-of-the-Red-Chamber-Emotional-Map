@@ -15,7 +15,7 @@ Interactive Next.js + D3 digital-humanities web app mapping emotions, Grand View
 
 </div>
 
-> **一句话速览 / Quick answer：** 把《红楼梦》（*Dream of the Red Chamber* / *Story of the Stone*）120 回做成互动地图的网站项目：拖动回目滑块，就能看大观园各个院落的情绪冷暖变化、人物去了哪以及人物关系连线图谱。 / An interactive web map for the classic Chinese novel *Dream of the Red Chamber* where you scrub through all 120 chapters to watch garden locations light up with character moods, movements, and relationship ties.
+> **一句话速览 / Quick answer：** 把《红楼梦》（*Dream of the Red Chamber* / *Story of the Stone*）120 回做成互动地图的网站项目：拖动回目滑块，就能看大观园各个院落的情绪冷暖变化、人物（宝黛钗等）去了哪以及人物关系连线图谱——告别看不出章回兴衰与空间移动的静态人物关系网，服务《石头记》红学数字人文阅读。 / An interactive web map for the classic Chinese novel *Dream of the Red Chamber* where you scrub through all 120 chapters to watch garden locations light up with character moods, movements, and relationship ties.
 
 <p align="center">
   <img src="docs/assets/reading-flow.svg" alt="红楼梦情绪地景图阅读路径：选一回书，进入地点，循人物去向，回看关系与兴衰。这是概念示意图，不是应用截图。" width="100%" />
