@@ -136,7 +136,7 @@ npm run build            # 生产构建
 <a id="english"></a>
 ## English overview
 
-This interactive project connects the 120 chapters of *Dream of the Red Chamber* with places, character annotations, curated relationships and visual atmosphere.
+This interactive digital-humanities web atlas connects all 120 chapters of Cao Xueqin's classic Chinese novel *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*) with spatial locations across Grand View Garden (*Daguanyuan*) and the Jia household, character trajectories, curated emotional annotations, and a D3 character-relationship network.
 
 Start at `/atlas` to scrub or play through chapters, inspect glowing places, and follow a character's annotated path. Explore `/timeline`, `/characters` and `/relations` for supporting views. The interface and literary commentary are primarily in Chinese; the novel's ending is not hidden.
 
