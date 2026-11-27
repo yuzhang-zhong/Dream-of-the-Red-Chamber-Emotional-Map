@@ -6,7 +6,8 @@
 
 **Dream of the Red Chamber Emotional Landscape**
 
-从第 27 回开始，看看人物和地点如何随章节变化。
+从第 27 回开始，按 120 回展示《红楼梦》大观园与贾府地点情绪热力、人物行踪轨迹与 D3 人物关系图谱的交互式可视化项目。<br>
+Interactive Next.js + D3 digital-humanities web app mapping emotions, Grand View Garden locations, character movements, and a D3 relationship network across all 120 chapters of *Dream of the Red Chamber* (*Hongloumeng* / *Story of the Stone*).
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.2.4-000000)](package.json)
 
