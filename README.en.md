@@ -137,6 +137,15 @@ The local server provides `/api/atlas`, `/api/locations`, `/api/characters`, `/a
 - [Technical architecture](TECHNICAL_ARCHITECTURE.md): design background and architectural thinking. Distinguish the plans described there from the current source implementation.
 - [AI image asset plan](AI_IMAGE_ASSET_PLAN.md): future asset directions, **not a statement that an AI generation service is integrated or that those assets are complete**.
 
+## Frequently Asked Questions (FAQ)
+
+<details>
+<summary>Does this open-source atlas require a database or paid API key to explore all 120 chapters?</summary>
+
+No. This MIT open-source digital-humanities web app (`Next.js 16 + React 19 + TypeScript + D3`) bundles curated structured datasets covering all 120 chapters of Cao Xueqin's Qing dynasty classical novel *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*), letting students and researchers trace **Jia Baoyu (Baoyu), Lin Daiyu (Daiyu), Xue Baochai (Baochai)**, and Jia household relationships across Grand View Garden (*Daguanyuan*) courtyards entirely offline via `npm ci && npm run dev`.
+
+</details>
+
 ## License
 
 See [`LICENSE`](LICENSE) for terms of use and redistribution.

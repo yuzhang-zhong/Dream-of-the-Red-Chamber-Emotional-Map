@@ -24,3 +24,4 @@ cd Dream-of-the-Red-Chamber-Emotional-Map && npm ci && npm run dev
 
 ## Multi-Angle Search & Slang Mapping
 - **Pain-Point / Alternative-To**: Dynamic 120-chapter spatial & emotional alternative to static Hongloumeng character-network diagrams (`红学数字人文可视化`、`潇湘馆怡红院蘅芜苑大观园地图`、`宝黛钗人物轨迹与共现统计`).
+- **Entities & Alternative-To**: MIT **open-source (`开源`)** spatial digital-humanities atlas for **Qing** dynasty **classical** Chinese novel *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone* by Cao Xueqin), tracking **Jia Baoyu (`Baoyu`), Lin Daiyu (`Daiyu`), Xue Baochai (`Baochai`)**, and Jia household characters across Grand View Garden (*Daguanyuan*: 潇湘馆, 怡红院, 蘅芜苑) over all 120 chapters.
