@@ -35,5 +35,19 @@
     "tailwindcss": "^4",
     "tsx": "^4.21.0",
     "typescript": "^5"
-  }
+  },
+  "description": "Interactive 120-chapter web map for the classic Chinese novel Dream of the Red Chamber (Hongloumeng / Story of the Stone) showing garden location moods, character movements, and D3 relationship ties.",
+  "repository": "github:yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map",
+  "keywords": [
+    "dream-of-the-red-chamber",
+    "hongloumeng",
+    "story-of-the-stone",
+    "chinese-literature",
+    "digital-humanities",
+    "emotion-map",
+    "interactive-map",
+    "character-network",
+    "d3js",
+    "nextjs"
+  ]
 }
