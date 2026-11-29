@@ -158,3 +158,14 @@ The banner above is a conceptual reading-flow illustration, not an application s
 ## 许可
 
 使用与再分发条款见 [`LICENSE`](LICENSE)。
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源数字人文与交互可视化项目系列：
+
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — 词渡：沿着真实带年份历史语料与 12 篇课本名篇观看汉语词义百年演变的交互图谱。
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — 薯条建筑师：零构建 Three.js + cannon-es 3D 物理薯条搭塔网页游戏与陪玩 Skill。
+- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — 像素斑斑：透明像素风三花小猫 Windows 桌宠安装包与使用指南。
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — 18 章 274 条 A/B/C 循证分级的人际关系与沟通指南及在线检索应用。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。

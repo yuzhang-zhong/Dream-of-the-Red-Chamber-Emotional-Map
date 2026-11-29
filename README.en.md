@@ -149,3 +149,14 @@ No. This MIT open-source digital-humanities web app (`Next.js 16 + React 19 + Ty
 ## License
 
 See [`LICENSE`](LICENSE) for terms of use and redistribution.
+
+## Related Projects
+
+Part of the open-source digital humanities & interactive visualization portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — *Passage of Meaning (词渡)*: Corpus-backed interactive atlas of how 188 Chinese words evolved across centuries.
+- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect) — *FriesCraft*: Zero-build Three.js + cannon-es 3D rigid-body physics stacking game & AI co-play Skill.
+- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — *Pixel Banban*: Transparent pixel-art calico cat Windows desktop pet.
+- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong) — Evidence-informed 18-chapter handbook & searchable app for interpersonal relationships and communication.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.

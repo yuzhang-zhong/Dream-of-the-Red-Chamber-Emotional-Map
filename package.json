@@ -48,6 +48,13 @@
     "interactive-map",
     "character-network",
     "d3js",
-    "nextjs"
+    "nextjs",
+    "daguanyuan",
+    "spatial-humanities",
+    "literary-visualization",
+    "d3",
+    "react",
+    "emotional-heatmap",
+    "database-free"
   ]
 }
