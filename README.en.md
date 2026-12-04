@@ -6,11 +6,7 @@
 
 **English** · [简体中文](README.md)
 
-**红楼梦情绪地景图**
-
-Start at chapter 27 and watch Grand View Garden's places, moods, and characters shift across all 120 chapters.
-
-[![Next.js](https://img.shields.io/badge/Next.js-16.2.4-000000)](package.json)
+Start at chapter 27 and watch Grand View Garden's courtyards, moods, and characters shift across all 120 chapters.
 
 [Start locally](#start) · [What to explore](#explore) · [Reading the data](#interpretation) · [Development and content](#develop)
 
@@ -20,7 +16,7 @@ Start at chapter 27 and watch Grand View Garden's places, moods, and characters 
   <img src="docs/assets/reading-flow.svg" alt="A reading path through the Dream of the Red Chamber Emotional Landscape: choose a chapter, enter a place, follow the characters, then revisit relationships and changing fortunes. This is a conceptual illustration, not an application screenshot." width="100%" />
 </p>
 
-This interactive web app rereads *Dream of the Red Chamber* through **space**. Scrub through chapters 1-120 to see courtyards brighten and cool with the story, and follow where characters gather, part, and move on to watch the same garden carry very different moods. The map is the main view, supported by character cards, a timeline, and a D3 relationship graph.
+This interactive web atlas rereads *Dream of the Red Chamber* through **place**. Scrub from chapter 27 across all 120 chapters to watch courtyards like Xiaoxiang Guan, Yihong Yuan, and Hengwu Yuan brighten and fade with the story, and follow where characters gather, cross paths, and drift apart. The garden map is the main view, paired with a timeline, character cards, and a relationship graph.
 
 The UI and literary commentary are primarily in Chinese.
 
@@ -31,12 +27,12 @@ The UI and literary commentary are primarily in Chinese.
 
 ### First visit
 
-1. **Begin at chapter 27.** `/atlas` opens at chapter 27 by default, showing the chapter title, character pins, and glowing courtyards.
-2. **Open a place.** Read brief spatial commentary and fate notes for spots like 潇湘馆 (Xiaoxiang Guan), 怡红院 (Yihong Yuan), and 蘅芜苑 (Hengwu Yuan), then connect them back to the chapter.
-3. **Play through the book.** Drag the chapter slider or hit play at 1× / 3× speed, and open the hotspots panel to compare the three brightest places in the current chapter.
-4. **Follow a character.** Click "人物" (Characters) in the top right to see each character's annotated locations, key chapters, and co-appearing figures, with direct jumps back to the map.
+1. Begin at chapter 27. `/atlas` opens at chapter 27 by default, showing the chapter title, character pins, and illuminated courtyards.
+2. Open a place. Read brief spatial commentary and fate notes for spots like 潇湘馆 (Xiaoxiang Guan), 怡红院 (Yihong Yuan), and 蘅芜苑 (Hengwu Yuan), then connect them back to the chapter.
+3. Play through the book. Drag the chapter slider or hit play at 1× / 3× speed, and open the hotspots panel to compare the three brightest places in the current chapter.
+4. Follow a character. Click "人物" (Characters) in the top right to see each character's annotated locations, key chapters, and co-appearing figures, with direct jumps back to the map.
 
-### Beyond the map
+### Five ways to read
 
 | Reading view | Local route | What you can do |
 | --- | --- | --- |
@@ -46,12 +42,12 @@ The UI and literary commentary are primarily in Chinese.
 | Character relationship appendix | `/relations` | Pick a character or edge to trace intimacy, conflict, power, dependence, misunderstanding, and shared fate |
 | About the project | `/about` | Read the spatial storytelling rationale |
 
-The map layers SVG with CSS lighting, seasonal markers, and chapter effects, while the relationship appendix uses a D3 layout. Both support comparison and close reading without prescribing a single literary interpretation.
+These views sit side by side to help you compare and reflect without treating any single literary reading as the only answer.
 
 <a id="start"></a>
 ## Run locally
 
-**Requirements: Node.js ≥ 20.9.0 and npm ≥ 10.** See [REQUIREMENTS.md](REQUIREMENTS.md) for full environment details.
+Requirements: Node.js ≥ 20.9.0 and npm ≥ 10. See [REQUIREMENTS.md](REQUIREMENTS.md) for full environment details.
 
 ```bash
 git clone https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map.git
@@ -60,16 +56,11 @@ npm ci
 npm run dev
 ```
 
-Open **http://localhost:3000/atlas** (the landing page is at **http://localhost:3000**). If port 3000 is taken, use the URL printed in your terminal.
+Open **<http://localhost:3000/atlas>** (the landing page is at <http://localhost:3000>). If port 3000 is taken, use the URL printed in your terminal.
 
-- No database, account login, or external AI API key is needed; all views run on structured TypeScript data bundled in the repo.
+- No database, account login, or external AI API key is needed; all views run on structured data bundled in the repo.
 - Initial setup requires npm registry access, and compilation fetches Geist fonts via `next/font/google`.
-- For a production build:
-
-```bash
-npm run build
-npm run start
-```
+- For a production build, run `npm run build && npm run start`.
 
 <a id="interpretation"></a>
 ## Where does the heat come from?
@@ -89,9 +80,12 @@ Navigation spans chapters 1-120, though manual annotation density varies across 
 <a id="develop"></a>
 ## Development and content maintenance
 
-### Stack and directory layout
+If you want to edit literary notes, update character mappings, or inspect the codebase, the technical layout, validation scripts, and local API routes are folded below.
 
-Next.js **16.2.4** App Router · React **19.2.4** · TypeScript · Tailwind CSS **4** · D3 · Framer Motion · Lucide React
+<details>
+<summary>Stack, directory layout, and content files</summary>
+
+Next.js 16.2.4 App Router · React 19.2.4 · TypeScript · Tailwind CSS 4 · D3 · Framer Motion · Lucide React (the map layers SVG with CSS lighting and seasonal markers; the relationship appendix uses a D3 force layout).
 
 ```text
 src/
@@ -115,7 +109,10 @@ Content files:
 - [chapter-appearances.ts](src/data/chapter-appearances.ts): chapter-to-character and location mappings, aliases, and fallback groups.
 - [chapter-seasons.ts](src/data/chapter-seasons.ts): seasonal inference rules.
 
-### Validation commands
+</details>
+
+<details>
+<summary>Validation commands and local read-only API</summary>
 
 ```bash
 npm run validate:content  # Check IDs, references, numeric bounds, 120 titles, and character coverage
@@ -126,36 +123,19 @@ npm run build             # Production build
 
 Content validation verifies schema and reference integrity, **not literary accuracy**. When adding characters or places, update IDs, chapter mappings, and relationships together. For content fixes, citing your edition, chapter, and passage helps review.
 
-### Read-only data API
-
-The local server exposes `/api/atlas`, `/api/locations`, `/api/characters`, `/api/relations`, and `/api/timeline`. Each response returns `data` and `meta` (schema version, content version, and generation timestamp) directly from repository data, with no external analytics calls.
-
-### Further reading
-
-- [Environment requirements](REQUIREMENTS.md): setup prerequisites and dependency notes.
-- [Technical architecture](TECHNICAL_ARCHITECTURE.md): design background and roadmap ideas (separate from what is currently implemented).
-- [AI image asset plan](AI_IMAGE_ASSET_PLAN.md): planned visual directions; no AI image generation service is connected in the current codebase.
-
-## Frequently Asked Questions (FAQ)
-
-<details>
-<summary>Does this open-source atlas require a database or paid API key to explore all 120 chapters?</summary>
-
-No. Built with `Next.js 16 + React 19 + TypeScript + D3` under an MIT license, the app bundles structured datasets for all 120 chapters of Cao Xueqin's *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*). Students and researchers can trace **Jia Baoyu (Baoyu), Lin Daiyu (Daiyu), Xue Baochai (Baochai)**, and Jia household ties across Grand View Garden (*Daguanyuan*) completely offline via `npm ci && npm run dev`.
+The local server also exposes read-only JSON routes at `/api/atlas`, `/api/locations`, `/api/characters`, `/api/relations`, and `/api/timeline`, each returning `data` and `meta` (schema version, content version, and generation timestamp) directly from repository data with no external analytics calls.
 
 </details>
+
+Further reading: [environment requirements](REQUIREMENTS.md) · [technical architecture](TECHNICAL_ARCHITECTURE.md) (planned ideas are separate from what is implemented) · [AI image asset plan](AI_IMAGE_ASSET_PLAN.md) (future visual ideas; no AI image generation service is connected).
 
 ## License
 
 See [`LICENSE`](LICENSE) for terms of use and redistribution.
 
-## Related Projects
+## Related projects
 
-More digital humanities and interactive visualization projects by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
-
-- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning): *Passage of Meaning (词渡)*, a corpus-backed interactive atlas tracing how 188 Chinese words evolved across centuries.
-- [mcd-fries-architect](https://github.com/yuzhang-zhong/mcd-fries-architect): *FriesCraft*, a zero-build Three.js + cannon-es 3D rigid-body physics stacking game and AI co-play Skill.
-- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases): *Pixel Banban*, a transparent pixel-art calico cat desktop pet for Windows.
-- [HowToGetAlong](https://github.com/yuzhang-zhong/HowToGetAlong): Evidence-informed 18-chapter handbook and searchable web app for interpersonal relationships and communication.
-
-> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
+- [Passage of Meaning (词渡)](https://github.com/yuzhang-zhong/passage-of-meaning): Trace how Chinese words shifted across centuries through dated citations and textbook essays.
+- [FriesCraft](https://github.com/yuzhang-zhong/mcd-fries-architect): Stack French fries and nuggets in a 3D physics browser game and try to hold a tower in the wind.
+- [Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases): A quiet pixel-art calico cat desktop pet for Windows who strolls, plays with toys, and unlocks everyday stories.
+- [High-Value Relationship Guide](https://github.com/yuzhang-zhong/HowToGetAlong): Practical 18-chapter relationship handbook rated by discomfort, time cost, and study evidence.
