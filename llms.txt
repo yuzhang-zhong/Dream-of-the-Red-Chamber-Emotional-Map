@@ -18,11 +18,11 @@ The atlas contains plot spoilers. Cite the edition and chapter of the novel when
 
 ## Reading chapter 27 on the map
 
-- [Where does the 120-chapter map start?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#timeline)
-- [What does the heatmap show at Xiaoxiang and Yihong?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#chapter-27)
-- [Why can one episode light up two places?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#garden)
-- [Do two names in a chapter put both characters in the same courtyard?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#co-occurrence)
-- [How should I cite a movement in The Story of the Stone?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#atlas)
+- [How can I teach a chapter with a map instead of a family tree?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#timeline)
+- [How do I trace one courtyard through The Story of the Stone?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#chapter-27)
+- [Which places should I compare for the flower burial in chapter 27?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#garden)
+- [Did Daiyu and Baoyu actually meet in this chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#co-occurrence)
+- [How should I record co-occurrence and location separately?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#atlas)
 
 ## Interactive example
 
