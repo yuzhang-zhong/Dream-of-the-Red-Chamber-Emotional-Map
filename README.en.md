@@ -13,7 +13,7 @@ Start at chapter 27 and watch Grand View Garden's courtyards, moods, and charact
 </div>
 
 <p align="center">
-  <img src="docs/assets/reading-flow.svg" alt="A reading path through the Dream of the Red Chamber Emotional Landscape: choose a chapter, enter a place, follow the characters, then revisit relationships and changing fortunes. This is a conceptual illustration, not an application screenshot." width="100%" />
+  <a href="docs/assets/reading-flow.svg"><img src="docs/assets/reading-flow.svg" alt="A reading path through the Dream of the Red Chamber Emotional Landscape: choose a chapter, enter a place, follow the characters, then revisit relationships and changing fortunes. This is a conceptual illustration, not an application screenshot." width="610" /></a>
 </p>
 
 This interactive web atlas rereads *Dream of the Red Chamber* through **place**. Scrub from chapter 27 across all 120 chapters to watch courtyards like Xiaoxiang Guan, Yihong Yuan, and Hengwu Yuan brighten and fade with the story, and follow where characters gather, cross paths, and drift apart. The garden map is the main view, paired with a timeline, character cards, and a relationship graph.
