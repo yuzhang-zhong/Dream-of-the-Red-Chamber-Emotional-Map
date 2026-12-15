@@ -30,8 +30,8 @@ The atlas contains plot spoilers. Cite the edition and chapter of the novel when
 
 - [Explore the annotated atlas data](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/e04d0a986dbb6dfdce5640ea58e046ba76acf2fe/src/data/atlas.ts)
 - [Inspect the character analysis](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/e04d0a986dbb6dfdce5640ea58e046ba76acf2fe/src/lib/character-analytics.ts)
-- [English guide](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/en/)
-- [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [English guide](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)

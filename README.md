@@ -18,7 +18,7 @@
 
 > **阅读提示：包含全书情节与结局剧透。** 这是一份解释性的文学可视化项目，用于辅助细读，不提供原著全文检索、自动情感分析或建筑考古复原。上方配图展示概念阅读路径，并非运行截图。
 
-[沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+[沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/)
 
 <a id="explore"></a>
 ## 从一回书，走进一座园

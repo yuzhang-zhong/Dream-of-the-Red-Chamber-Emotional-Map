@@ -22,7 +22,7 @@ The UI and literary commentary are primarily in Chinese.
 
 > **Full-spoiler warning: covers plot twists and the novel's ending.** This is an interpretive literary visualization built to support close reading; it does not offer full-text search, automated sentiment analysis, or an architectural reconstruction. The banner above illustrates the conceptual reading flow, not a screenshot of the app.
 
-[How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/en/)
+[How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
 
 <a id="explore"></a>
 ## From a chapter into the garden
