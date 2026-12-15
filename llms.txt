@@ -1,0 +1,17 @@
+# Dream of the Red Chamber Emotional Map
+
+> The Dream of the Red Chamber Emotional Map pairs an interactive garden plan with a 120-chapter timeline. Read an annotated courtyard alongside the characters recorded there and the other people who appear in that chapter.
+> 红楼梦情绪地景图把大观园地图与 120 回时间轴连在一起。点开一座院落，就能把地点注解、人物行踪和同回出现的人放在一起读。
+
+## Guides
+
+- [How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/en/)
+- [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [GitHub README](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map#readme)
+
+## Sources
+
+- [Explore the annotated atlas data](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/e04d0a986dbb6dfdce5640ea58e046ba76acf2fe/src/data/atlas.ts)
+- [Inspect the character analysis](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/e04d0a986dbb6dfdce5640ea58e046ba76acf2fe/src/lib/character-analytics.ts)
+
+The atlas contains plot spoilers. Cite the edition and chapter of the novel when using a reading in class.
