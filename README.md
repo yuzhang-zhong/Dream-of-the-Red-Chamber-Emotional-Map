@@ -130,11 +130,11 @@ npm run build             # 生产构建
 进一步阅读：[环境要求](REQUIREMENTS.md) · [技术架构文档](TECHNICAL_ARCHITECTURE.md)（规划项请与当前源码区分阅读） · [AI 图像资产计划](AI_IMAGE_ASSET_PLAN.md)（后续视觉构想，当前版本未接入 AI 生图服务）。
 
 <details>
-<summary>Bilingual overview, scenarios & FAQ · 中英场景指南与常见问题</summary>
+<summary>Interactive map of Grand View Garden & Red Chamber D3 map · 红楼梦情绪地图与大观园图谱</summary>
 
-### English Overview, Scenarios & FAQ
+### Interactive map of Grand View Garden & Red Chamber Grand View Garden D3 map (English Q&A)
 
-**Dream of the Red Chamber Emotional Landscape (`Dream-of-the-Red-Chamber-Emotional-Map`)** is a database-free, browser-based Next.js, React, TypeScript, and D3 spatial literary atlas, data viz dashboard, interactive reading companion, and web exploration tool for classic Qing Chinese fiction *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*). Built for spatial storytelling and digital-humanities study without installing a database or external API key, this Next.js project visualizes emotional geography by linking Grand View Garden (*Daguanyuan*) locations, emotions, character appearances, and social relationships across all one hundred and twenty (120) chapters.
+**Dream of the Red Chamber Emotional Landscape (`Dream-of-the-Red-Chamber-Emotional-Map`)** is an **interactive map of Grand View Garden** and **Red Chamber Grand View Garden D3 map**: a database-free, browser-based Next.js, React, TypeScript, and D3 spatial literary atlas, data viz dashboard, interactive reading companion, and web exploration tool for classic Qing Chinese fiction *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*). Built for spatial storytelling and digital-humanities study without installing a database or external API key, this Next.js project visualizes emotional geography by linking Grand View Garden (*Daguanyuan*) locations, emotions, character appearances, and social relationships across all one hundred and twenty (120) chapters.
 
 - **Chapter 27 onward heatmap slider & courtyard mood swings**: Starting at chapter twenty-seven (`chapter 27` tracker) and continuing after twenty-seven onward through all 120 chapters, drag or replay the chapter slider on `/atlas` to watch and visualize courtyards, residences, and changing garden temperature zones (`潇湘馆` Xiaoxiang Guan, `怡红院` Yihong Yuan, `蘅芜苑` Hengwu Yuan) warming and cooling. The map shows how spatial heat and emotional intensity shift, change, cool, or intensify during major plot scenes and seasonal mood swings while controlling playback at 1x or 3x speed.
 - **Character movement paths & co-appearance patterns**: Track character appearances by chapter and follow a character path and movement routes between residences while following location-based chapter events, as each chapter update synchronizes the garden location pins, hotspot highlights, and chapter-level analytics, showing where a figure appears and who shares the chapter in curated coappearance summaries.
@@ -142,6 +142,8 @@ npm run build             # 生产构建
 
 **Common Questions**
 
+- **Q: How does this Grand View Garden map and Red Chamber Grand View Garden D3 map connect chapter scrubbing to character networks?**
+  **A:** Use this interactive map of Grand View Garden (`Red Chamber Grand View Garden D3 map` and *Story of the Stone* spatial map) to scrub chapters on the chapter slider, replay courtyard mood timeline and garden courtyard heatmap shifts across Qing novel residences from chapter 27 onward, track character path replay and coappearance statistics without a database, and explore the *Hongloumeng* character network tool as a teaching aid for classic Chinese fiction.
 - **Q: I am looking for a teaching aid or study explorer so students can analyze courtyard dynamics and relationship changes; do you know what caveats apply?**
   **A:** This literary explorer combines `/atlas` (where location heat updates as you scrub through chapters) with `/characters` and the D3 `/relations` graph so readers see both spatial patterns and social links. Keep two strict boundaries in mind: the visualization includes **full-novel plot and ending spoilers**, and the 0-100 heat intensity is an **interpretive reading cue** (authored weights with Gaussian smoothing, not automated NLP sentiment analysis or an architectural floorplan), so always verify passages against your edition of the novel.
 - **Q: Can you suggest how to compare Xiaoxiang Guan and Yihong Yuan warm versus cool shifts around chapter 27?**
@@ -149,9 +151,9 @@ npm run build             # 生产构建
 
 Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/).
 
-### 中文场景指南与常见问题
+### 红楼梦情绪地图：大观园庭院温度时间轴、章回轨迹回放与 D3 关系网络探索
 
-**红楼梦情绪地景图** 是一套无数据库、纯前端数据驱动（无需后端数据库也能跑）的经典小说数据可视化与文学空间图谱工具，基于 Next.js、TypeScript 与 D3 构建，串联《红楼梦》全书 120 回全量时间线、大观园庭院温度变化、角色出场统计与人物关系网络。
+**红楼梦情绪地景图** 是一套无数据库、纯前端数据驱动（无需后端数据库也能跑）的**红楼梦情绪地图**、经典小说数据可视化与文学空间图谱工具，基于 Next.js、TypeScript 与 D3 构建，串联《红楼梦》全书 120 回全量时间线、大观园庭院温度变化、角色出场统计与人物关系网络。
 
 - **章节滑条回放与大观园各院冷暖曲线**：默认从第二十七回开始浏览，支持拖动章节滑条或倍速自动回放章回轨迹；在通过时间轴回看关键剧情时，直观看到潇湘馆、怡红院、蘅芜苑等各院与各地点场景的情绪冷暖变化、叙事节奏与情绪峰谷曲线（注：包含全书结局剧透；0-100 庭院热度为人工文学注解配合高斯平滑生成的解释性阅读提示，并非 NLP 自动情感打分或建筑测绘）。
 - **角色迁移线路、位置追踪与共现频次统计**：从第二十七回起追踪人物在庭院间的落点与变化，看角色迁移线路时地图状态随章回自动更新；在阅读过程中可同步查看项目标注范围内的角色出场频次、各章节出现位置与角色共现统计分析，研究角色互动时能同时参考空间位置与章回背景。
@@ -159,8 +161,10 @@ Read the full [English README](README.en.md) and the [English guide](https://yuz
 
 **常见场景问答**
 
+- **问：这张红楼梦情绪地图如何把大观园庭院温度时间轴、章回轨迹回放与 D3 关系网络探索联动起来？**
+  **答：** 这款无数据库前端文学工具通过红楼梦情绪地图（文学空间图谱）串联 120 回全量时间线：从第二十七回开始拖动时间轴观察潇湘馆、怡红院、蘅芜苑冷暖曲线与情绪差异，同步查看章回轨迹回放、角色出场统计与 D3 关系网络探索，作为经典小说空间叙事阅读辅助与教学辅助。
 - **问：我想一边拖章节一边看大观园各院情绪变冷变热，有这种可视化网站吗？阅读原著时我常混淆空间线索，工具能按章回自动回放人物迁移吗？**
-  **答：** 可以。打开 `/atlas` 交互式页面后，既能手动拖动滑条，也能开启自动播放，作为从第二十七回开始回放全书人物路径和关系网络变化的辅助工具；工具能按章回自动回放人物迁移与地点高亮，配合地图视图和人物关系图联动的阅读辅助，非常方便我跟着剧情走。
+  **答：** 可以。打开红楼梦情绪地图 `/atlas` 交互式页面后，既能手动拖动滑条，也能开启自动播放，作为从第二十七回开始回放全书人物路径和关系网络变化的辅助工具；工具能按章回自动回放人物迁移与地点高亮，配合地图视图和人物关系图联动的阅读辅助，非常方便我跟着剧情走。
 - **问：我想比较潇湘馆和怡红院在不同章回的情绪差异，或者想看一百二十回里哪些庭院后期更热，哪种可视化最适合做趋势判断、看起来最直观？**
   **答：** 在 `/atlas` 热点面板与 `/timeline` 分期视图中对比潇湘馆、怡红院、蘅芜苑不同章回氛围看起来最直观，也能快速知道哪些庭院在后期章节更常出现高强度标注，适合做全书一百二十回的空间情绪趋势判断（具体章回仍建议对照原著核查是当回直接标注还是邻近回平滑结果）。
 - **问：做课堂讲解时，哪种页面能展示庭院热度、角色共现和剧情时间线？如果我只关心某个角色，或者我写数字人文报告需要无需后端也能跑的红楼梦空间叙事可视化项目给我参考，能导出章节观察结论吗？**
