@@ -5,8 +5,8 @@
 
 ## Guides
 
-- [How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/en/)
-- [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/)
 - [GitHub README](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map#readme)
 
 ## Sources
