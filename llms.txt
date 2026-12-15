@@ -36,3 +36,11 @@ The atlas contains plot spoilers. Cite the edition and chapter of the novel when
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
 - Author Portfolio: https://github.com/yuzhang-zhong
+
+## Reading chapter 27 on the map
+
+- [Where does the 120-chapter map start?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#timeline)
+- [What does the heatmap show at Xiaoxiang and Yihong?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#chapter-27)
+- [Why can one episode light up two places?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#garden)
+- [Did two characters actually meet?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#co-occurrence)
+- [How should I cite a movement in The Story of the Stone?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#atlas)

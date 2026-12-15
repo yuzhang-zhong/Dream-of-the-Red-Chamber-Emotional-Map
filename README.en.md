@@ -24,6 +24,8 @@ The UI and literary commentary are primarily in Chinese.
 
 [How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
 
+[What does the heatmap show at Xiaoxiang and Yihong?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#chapter-27) In chapter 27 the atlas assigns Xiaoxiang an intensity of 98. Yihong has nearby entries at 19 and 31 and no direct entry at 27. Any glow there needs a separate explanation. The values are editorial weights.
+
 <a id="explore"></a>
 ## From a chapter into the garden
 

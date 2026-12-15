@@ -20,6 +20,8 @@
 
 [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/)
 
+[第 27 回潇湘馆和怡红院能直接比亮度吗？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/#chapter-27) 潇湘馆在第 27 回有强度 98 的人工标注。怡红院相邻记录在第 19、31 回，第 27 回没有直接记录。看到光晕时还要查平滑规则，不能当成事件次数。
+
 <a id="explore"></a>
 ## 从一回书，走进一座园
 
