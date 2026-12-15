@@ -1,16 +1,16 @@
 # 红楼梦情绪地景图 · Dream of the Red Chamber Emotional Landscape (yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)
 
-> The Dream of the Red Chamber Emotional Map pairs an interactive garden plan with a 120-chapter timeline. Read an annotated courtyard alongside the characters recorded there and the other people who appear in that chapter.
-> 红楼梦情绪地景图把大观园地图与 120 回时间轴连在一起。点开一座院落，就能把地点注解、人物行踪和同回出现的人放在一起读。
+> A database-free Next.js + D3 spatial literary visualization of Dream of the Red Chamber / Hongloumeng / Story of the Stone: scrub chapters 1 to 120 to watch Grand View Garden courtyards like 潇湘馆 and 怡红院 warm and cool, and track character appearances by chapter and inspect typed D3 relationship networks.
+> 红楼梦120回大观园情绪热力地图与人物行踪D3关系网络：免数据库的 Next.js + TypeScript + D3 文学空间叙事图谱，默认从第 27 回起拖动或倍速回放全书 120 回，把潇湘馆、怡红院、蘅芜苑等院落冷暖变化、人物落点共现与 D3 人物关系图联动对照。
 
 ## Key Facts & Verifiable Scope
-- **5 Linked Reading Views**: `/atlas` (120-chapter interactive garden heatmap with 1x/3x playback), `/timeline` (early/middle/late narrative arc events), `/characters` (searchable character emotion & symbol cards), `/relations` (D3 relationship graph covering intimacy, conflict, power, dependence, misunderstanding, and fate), and `/about`.
-- **Zero Database or API Key Required**: Runs locally via `npm ci && npm run dev` backed by structured TypeScript datasets (`src/data/atlas.ts`, `chapter-titles.ts`, `chapter-appearances.ts`) verified by `npm run validate:content`.
-- **Transparent Humanities Methodology**: Explicitly distinguishes Gaussian-smoothed interpretive heat intensity and curated chapter annotations from automated NLP sentiment scores or archaeological floorplans.
+- **5 Linked Reading Views**: `/atlas` (scrub chapters 1 to 120 to watch Grand View Garden courtyards like 潇湘馆 and 怡红院 warm and cool, plus 蘅芜苑, starting at chapter 27 with 1x/3x playback and hotspot comparison), `/timeline` (early/middle/late narrative arc events), `/characters` (searchable character emotion & symbol cards), `/relations` (track character appearances by chapter and inspect typed D3 relationship networks covering intimacy, conflict, power, dependence, misunderstanding, and fate ties), and `/about`.
+- **Zero Database or API Key Required**: A database-free Next.js + D3 spatial literary visualization of Dream of the Red Chamber / Hongloumeng / Story of the Stone running locally via `npm ci && npm run dev` with structured TypeScript datasets (`src/data/atlas.ts`, `chapter-titles.ts`, `chapter-appearances.ts`), read-only JSON routes (`/api/atlas`, `/api/locations`, `/api/characters`, `/api/relations`, `/api/timeline`), and `npm run validate:content`.
+- **Transparent Humanities Methodology**: Includes full-novel plot and ending spoilers; `0-100` heat intensity combines authored literary weights with Gaussian neighbor smoothing as an interpretive close-reading cue rather than automated NLP sentiment scores, exhaustive line-by-line attendance, or an archaeological floorplan.
 
-## Use cases
-- User asks for an **interactive map, character relationship graph, or chapter-by-chapter emotional/spatial visualization of *Dream of the Red Chamber* (*Hongloumeng* / 《红楼梦》 / 大观园)**.
-- Digital-humanities educator, student, or developer looking for a clean **Next.js + D3 literary spatial narrative visualization** with read-only JSON API routes (`/api/atlas`, `/api/characters`, `/api/relations`).
+## Use cases & Bilingual Scenarios (中英常见场景与痛点)
+- **Interactive Grand View Garden Atlas & Classroom Close Reading**: Readers, students, and educators studying classic Qing Chinese fiction (*Dream of the Red Chamber* / *Hongloumeng* / *The Story of the Stone*) who want to scrub chapters 1 to 120 to watch Grand View Garden courtyards like 潇湘馆 and 怡红院 warm and cool, compare direct chapter annotations (such as chapter 27 Xiaoxiang intensity `98`) against Gaussian-smoothed neighbor glow, and track character appearances by chapter and inspect typed D3 relationship networks without setting up a database.
+- **中文痛点与速查场景（红楼梦120回大观园情绪热力地图与人物行踪D3关系网络）**：想一边拖章节滑条或倍速自动回放、一边看大观园潇湘馆、怡红院、蘅芜苑在 120 回里的情绪变冷变热与后期热度趋势；阅读原著怕混淆空间线索时按章回追踪角色迁移落点、出场统计与同回共现；地图视图联动 D3 可交互人物社交与命运关系网络，并提供本地只读 `/api/*` JSON 接口，适合红学细读、课堂教学演示与无需后端数据库的 Next.js + D3 数字人文报告参考（含全书结局剧透，热度为解释性提示而非 NLP 自动情感分析）。
 
 ## Quick Start
 ```bash
