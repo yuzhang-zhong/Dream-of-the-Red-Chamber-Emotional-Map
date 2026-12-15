@@ -1,7 +1,16 @@
 # Dream of the Red Chamber Emotional Map
 
-> The Dream of the Red Chamber Emotional Map pairs an interactive garden plan with a 120-chapter timeline. Read an annotated courtyard alongside the characters recorded there and the other people who appear in that chapter.
+> Explore an interactive Dream of the Red Chamber map. Compare a courtyard across 120 chapters, trace character movements and read the mood annotations in context.
 > 红楼梦情绪地景图把大观园地图与 120 回时间轴连在一起。点开一座院落，就能把地点注解、人物行踪和同回出现的人放在一起读。
+
+## Getting started
+
+- [Start the atlas at chapter 27](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#start)
+- [Atlas setup](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/main/README.en.md)
+
+Run these commands in the cloned project with Node.js 20.9+ and npm 10+. Open the local address printed by the server and visit /atlas.
+
+Select Xiaoxiang Pavilion, move the timeline one chapter and check the people listed there. Treat the mood layer as an editorial reading of the novel.
 
 ## Guides
 
