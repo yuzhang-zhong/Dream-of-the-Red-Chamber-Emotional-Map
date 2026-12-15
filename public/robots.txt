@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/sitemap.xml

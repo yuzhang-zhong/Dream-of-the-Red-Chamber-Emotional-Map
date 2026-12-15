@@ -14,7 +14,7 @@
   <a href="docs/assets/reading-flow.svg"><img src="docs/assets/reading-flow.svg" alt="红楼梦情绪地景图阅读路径：选一回书，进入地点，循人物去向，回看关系与兴衰。这是概念示意图，不是应用截图。" width="610" /></a>
 </p>
 
-这个项目试图用**空间**来重读《红楼梦》。从第 27 回起步，拖动 1 到 120 回的进度条，你会看到潇湘馆、怡红院、蘅芜苑等院落随着情节明暗流转；跟着人物的出现、聚散与去向，同一座园子在前后章节里承载着截然不同的情绪。园林地图是主界面，时间线、人物情绪卡和人物关系图则放在一旁辅助对照。
+这个项目试图用**空间**来重读《红楼梦》。从第 27 回起步，拖动覆盖全书 120回的进度条，你会在这张大观园互动地图上看到潇湘馆、怡红院、蘅芜苑等院落的情绪热力随着情节明暗流转；跟着人物行踪的聚散与去向，同一座园子在前后章节里承载着截然不同的悲欢。园林互动地图是主界面，时间线、人物情绪卡和 D3 人物关系图则放在一旁辅助对照。
 
 > **阅读提示：包含全书情节与结局剧透。** 这是一份解释性的文学可视化项目，用于辅助细读，不提供原著全文检索、自动情感分析或建筑考古复原。上方配图展示概念阅读路径，并非运行截图。
 
@@ -128,6 +128,18 @@ npm run build             # 生产构建
 </details>
 
 进一步阅读：[环境要求](REQUIREMENTS.md) · [技术架构文档](TECHNICAL_ARCHITECTURE.md)（规划项请与当前源码区分阅读） · [AI 图像资产计划](AI_IMAGE_ASSET_PLAN.md)（后续视觉构想，当前版本未接入 AI 生图服务）。
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+**Dream of the Red Chamber Emotional Landscape** is a database-free Next.js and D3 spatial literary atlas and interactive map of Grand View Garden (*Daguanyuan*) across all 120 chapters of *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*).
+
+- **Courtyard emotional heatmap & trajectories**: Scrub through 120 chapters on `/atlas` to follow the courtyard emotional heatmap (`潇湘馆` Xiaoxiang Guan, `怡红院` Yihong Yuan, `蘅芜苑` Hengwu Yuan), seasonal mood shifts, and annotated character movements.
+- **Character cards & D3 relationship graph**: Pair the garden map with `/timeline`, searchable character cards on `/characters`, and the D3 relationship graph on `/relations` without needing a database or external API key.
+
+Read the full [English README](README.en.md) and the [English guide](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/).
+
+</details>
 
 ## 许可
 
