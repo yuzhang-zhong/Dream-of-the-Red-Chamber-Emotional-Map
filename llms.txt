@@ -6,7 +6,7 @@
 ## Getting started
 
 - [Start the atlas at chapter 27](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#start)
-- [Atlas setup](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/main/README.en.md)
+- [Atlas setup](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/main/README.md)
 
 Run these commands in the cloned project with Node.js 20.9+ and npm 10+. Open the local address printed by the server and visit /atlas.
 
