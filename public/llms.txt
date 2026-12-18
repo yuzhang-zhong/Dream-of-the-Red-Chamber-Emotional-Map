@@ -19,7 +19,7 @@ cd Dream-of-the-Red-Chamber-Emotional-Map && npm ci && npm run dev
 ```
 
 ## Key Files
-- [README (简体中文)](README.md) · [README (English)](README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 - [Atlas Data](src/data/atlas.ts) · [120 Chapter Titles](src/data/chapter-titles.ts) · [Content Validator](scripts/validate-content.ts)
 
 ## How does Grand View Garden change from chapter to chapter?
