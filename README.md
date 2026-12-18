@@ -138,11 +138,11 @@ Further reading: [environment requirements](REQUIREMENTS.md) · [technical archi
 **Is a courtyard's brightness a measured emotion score?**
 No. Heat comes from authored key chapters and weights, smoothed into nearby chapters with a Gaussian decay function. The 0-100 scale is visual emphasis, not model confidence, word frequency, or empirical sentiment, and no sentiment model runs.
 
-**Can I compare Xiaoxiang Guan and Yihong Yuan at chapter 27?**
-Not directly. Xiaoxiang Guan has an authored intensity of 98 in chapter 27, while Yihong Yuan has entries at chapters 19 and 31 and none at 27, so any glow there comes from smoothing. Open `/atlas` at chapter 27 and use the hotspots panel to compare.
+**How do I see which places matter most in a chapter?**
+Drag the chapter slider in `/atlas` to that chapter and open the hotspots panel, which lists the three brightest places. A place with no annotation in that chapter can still glow faintly, because heat spreads from nearby chapters.
 
 **Does it need a database or an API key?**
-No. All views run on structured data bundled in the repo, with no database, account login, or external AI API key. The first `npm ci` needs npm registry access, and the build fetches Geist fonts via `next/font/google`.
+No. Every view runs on data bundled in the repository, with no account, login, or AI model calls. Only installing dependencies and building need internet access.
 
 **Can I follow a single character?**
 Yes. Click `人物` (Characters) in the top right or open `/characters` to see a character's annotated locations, key chapters, and co-appearing figures, with jumps back to the map. Percentages and co-occurrence counts reflect project annotations, not every appearance in the novel.
