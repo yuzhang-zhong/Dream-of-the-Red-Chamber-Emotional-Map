@@ -1,0 +1,58 @@
+# Dream of the Red Chamber Emotional Map
+
+> Explore an interactive Dream of the Red Chamber map. Compare a courtyard across 120 chapters, trace character movements and read the mood annotations in context.
+> 红楼梦情绪地景图把大观园地图与 120 回时间轴连在一起。点开一座院落，就能把地点注解、人物行踪和同回出现的人放在一起读。
+
+This is the long version of [llms.txt](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/llms.txt). It answers the questions that the short version only links to.
+
+## What the atlas contains
+
+The app has five views. /atlas is the garden map with a chapter slider from 1 to 120. /timeline follows the story's main events, /characters holds searchable character cards, /relations draws a relationship graph, and /about explains the method.
+
+Each courtyard carries chapter notes with an intensity from 0 to 100. These are editorial weights for close reading, smoothed between nearby chapters. They are not automated sentiment scores, and the garden plan is not an archaeological floorplan. The atlas contains plot spoilers. Cite the edition and chapter of the novel when using a reading in class.
+
+## Run it locally
+
+```bash
+git clone https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map.git
+cd Dream-of-the-Red-Chamber-Emotional-Map && npm ci && npm run dev
+```
+
+Use Node.js 20.9 or later and npm 10 or later. Open the local address the server prints and visit /atlas. The data ships with the app, so it needs no database or API key.
+
+## How does Grand View Garden change from chapter to chapter?
+
+Open /atlas and pick Xiaoxiang Pavilion. Read its note, then move the slider to a later chapter while keeping the same courtyard in view. Compare the chapter title, the highlighted places and the people who appear there.
+
+## Reading chapter 27 on the map
+
+### Where does the 120-chapter map start?
+
+The local atlas opens at chapter 27. Keep Xiaoxiang Pavilion selected and move back to 23, then forward to 45. These three chapters have direct notes, so you can compare the text behind each change. [Read on the site](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#timeline)
+
+### What does the map show at Xiaoxiang and Yihong in chapter 27?
+
+The atlas gives Xiaoxiang an intensity of 98 in chapter 27. Yihong Court has notes at chapters 19 and 31 but none at 27, so any glow there comes from smoothing between nearby chapters. [Read on the site](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#chapter-27)
+
+### Why can one episode light up two places?
+
+The flower burial has its own chapter 27 note at the flower mound, weighted 100. Compare that place with Daiyu's courtyard. One note points to the scene, the other to her sense of home. [Read on the site](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#garden)
+
+### Do two names in a chapter put both characters in the same courtyard?
+
+Not by itself. To compare Daiyu and Baoyu, check chapter appearances first, then the courtyard records, then the scene in the novel. If only the chapter matches, record it as co-occurrence and leave a shared place or a conversation unconfirmed. [Read on the site](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#co-occurrence)
+
+### How should I cite a movement in The Story of the Stone?
+
+Record the edition, chapter, character, place and passage. Keep a separate column for the map's interpretation. A gap between recorded appearances leaves the route unknown. [Read on the site](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#atlas)
+
+## Guides
+
+- [How does Grand View Garden change from chapter to chapter?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [沿着《红楼梦》120 回，大观园的情绪如何变化？](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/)
+- [GitHub README](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map#readme)
+
+## Sources
+
+- [Explore the annotated atlas data](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/e04d0a986dbb6dfdce5640ea58e046ba76acf2fe/src/data/atlas.ts)
+- [Inspect the character analysis](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/e04d0a986dbb6dfdce5640ea58e046ba76acf2fe/src/lib/character-analytics.ts)
