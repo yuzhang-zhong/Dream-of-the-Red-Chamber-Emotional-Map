@@ -37,3 +37,7 @@ The atlas contains plot spoilers. Cite the edition and chapter of the novel when
 
 - [Three returns to Xiaoxiang.](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#exhibit) Stay in Daiyu’s courtyard as the story moves from a new home to a lament and a late conversation. Select a chapter to see its annotation.
 - [Source for the example](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map/blob/34cc21cfd195dc4a8c11b1d5d662a9be9f2c0b02/src/data/atlas.ts)
+
+## Optional
+
+- [Full text](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/llms-full.txt): longer answers to the questions above
