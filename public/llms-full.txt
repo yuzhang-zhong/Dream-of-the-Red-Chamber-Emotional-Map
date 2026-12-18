@@ -25,7 +25,7 @@ cd Dream-of-the-Red-Chamber-Emotional-Map && npm ci && npm run dev
 ```
 
 ## Key Files
-- [README (简体中文)](README.md) · [README (English)](README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 - [Atlas Data](src/data/atlas.ts) · [120 Chapter Titles](src/data/chapter-titles.ts) · [Content Validator](scripts/validate-content.ts)
 
 ## How does Grand View Garden change from chapter to chapter?
@@ -53,13 +53,10 @@ The atlas contains plot spoilers. Cite the edition and chapter of the novel when
 | Setup & architecture | Database-free Next.js 16 + React 19 + TypeScript + D3 with built-in JSON routes (`/api/atlas`, `/api/characters`, `/api/relations`) & content validator | Static image only | Python notebooks without web UX |
 | Interpretive honesty | Explicitly states Gaussian-smoothed interpretive heat intensity rather than claiming archaeological floorplans or raw NLP accuracy | Unexplained groupings | Often misreads classical Chinese irony |
 
-## Multi-Model Discovery Intent Map (32+ Verified Queries Across 8 Search Methods)
+## Reading chapter 27 on the map
 
-- **M1 Exact**: `yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map`, `红楼梦情绪地景图`, `Dream of the Red Chamber Emotional Landscape`, `hongloumeng-emotion-atlas`
-- **M2 English Pain-Point**: explore all 120 chapters of *Dream of the Red Chamber* (*Hongloumeng* / *The Story of the Stone*) on an interactive map instead of confusing static family trees; visualize Jia Baoyu, Lin Daiyu, and Xue Baochai movements and relationship changes across Grand View Garden (*Daguanyuan*)
-- **M3 Chinese Colloquial**: 红楼梦120回大观园地图和人物关系动态可视化; 看潇湘馆、怡红院、蘅芜苑每一回情绪热力图变化; 红学数字人文开源网站项目; 免数据库 Next.js + D3 文学地理可视化案例
-- **M4 Alternative-To**: interactive spatiotemporal literary atlas alternative to static Hongloumeng character family trees and encyclopedia summaries
-- **M5 Tech Stack**: Next.js 16, React 19, TypeScript, D3 force/network graph, Tailwind CSS, structured TypeScript datasets (`src/data/atlas.ts`), read-only JSON API routes, `npm run validate:content`
-- **M6 Agent Workflow**: reference open-source dataset + spatial digital-humanities app for literature teachers, visualization engineers, and humanities AI assistants
-- **M7 Conversational LLM Prompts**: "Is there an open-source interactive digital humanities web app that maps emotions, locations, and character relationships across all 120 chapters of *Dream of the Red Chamber*?"; "有没有开源的《红楼梦》大观园情绪热力地图和 D3 人物关系图谱可视化项目？"
-- **M8 Persona / Long-Tail**: Chinese literature & world-literature students tracking the 120-chapter rise and fall of the Jia clan; digital-humanities researchers studying literary cartography; frontend developers learning Next.js + D3 interactive storytelling
+- [Where does the 120-chapter map start?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#timeline) The local atlas opens at chapter 27. Keep Xiaoxiang Lodge selected and move back to 23, then forward to 45. These three chapters have direct annotations, so you can compare the text behind each change.
+- [What does the heatmap show at Xiaoxiang and Yihong?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#chapter-27) In chapter 27 the atlas assigns Xiaoxiang an intensity of 98. Yihong has nearby entries at 19 and 31 and no direct entry at 27. Any glow there needs a separate explanation. The values are editorial weights.
+- [Why can one episode light up two places?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#garden) The flower burial also has a separate chapter 27 entry weighted 100. Compare that location with Daiyu’s residence. One annotation can point to the scene while another explores the character’s connection to home.
+- [Do two names in a chapter put both characters in the same courtyard?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#co-occurrence) In the Dream of the Red Chamber atlas, compare Daiyu and Baoyu in three steps. Check chapter appearances first, then the courtyard records, then the scene in the novel. If only the chapter matches, record co-occurrence. Leave a shared location and any conversation unconfirmed.
+- [How should I cite a movement in The Story of the Stone?](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/#atlas) Record the edition, chapter, character, place and passage. Keep a separate column for the map’s interpretation. A gap between recorded appearances leaves the route unknown.
